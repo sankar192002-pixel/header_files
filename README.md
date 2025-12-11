@@ -1,2 +1,2 @@
 # header_files
-It contains all command header files details.
+It contains all M2MB header files details.
